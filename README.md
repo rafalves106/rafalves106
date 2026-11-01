@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://github.com/rafalves106?tab=repositories">
-    <img src="card/card.svg" width="480" alt="SUBJECT R-106 — Rafael Alves"/>
+    <img src="card/card-wide.svg" width="100%" alt="SUBJECT R-106 — Rafael Alves"/>
   </a>
 </div>
 
