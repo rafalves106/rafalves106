@@ -1,5 +1,11 @@
 # Rafael Alves
 
+<div align="center">
+  <a href="https://github.com/rafalves106?tab=repositories">
+    <img src="card/card.svg" width="480" alt="SUBJECT R-106 — Rafael Alves"/>
+  </a>
+</div>
+
 Sou estudante de Ciência da Computação e estou construindo minha carreira em cibersegurança. Venho do desenvolvimento, com C# .NET e React, e isso mudou o jeito como estudo segurança: antes de aprender a explorar uma falha, quero entender como ela foi parar no código.
 
 Hoje meus estudos estão em Linux, redes, segurança web (OWASP Top 10) e Python para automatizar tarefas de segurança. Boa parte disso eu pratico construindo a [Focadu](https://focadu.falveshub.com), uma plataforma de estudo que mantenho em produção.
